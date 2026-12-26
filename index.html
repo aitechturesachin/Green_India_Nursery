@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#203d29">
+<meta name="description" content="Discover plants and garden services at Green India Nursery, Rajhara. Interactive showroom preview.">
+<title>Green India Nursery — Grow a greener life</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline"><span>Plants, gardens & green spaces</span><span>Rajhara · Pandawa More</span></div>
+<header class="header" id="top">
+  <a class="brand" href="#top" aria-label="Green India Nursery home"><span class="logo"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 41V19M24 29C8 29 6 14 6 12c13 0 18 7 18 17ZM24 22C24 10 34 6 41 6c0 10-4 16-17 16Z" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 41h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span><span>Green India<span class="brand-sub">NURSERY</span></span></a>
+  <nav id="navigation" aria-label="Main navigation"><a href="#plants">Plants</a><a href="#gardens">Garden services</a><a href="#story">Our story</a><a href="#visit">Visit us</a></nav>
+  <div class="nav-actions"><button class="enquiry-button" data-open-enquiry aria-label="Open enquiry list"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l1.5 13h-15L6 8Z M9 9V6a3 3 0 0 1 6 0v3" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Enquiries</span><b class="count">0</b></button><button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+</header>
+<main id="main">
+<section class="hero container">
+ <div class="hero-copy">
+ <div class="eyebrow"><span class="seed"></span> YOUR LOCAL NURSERY IN RAJHARA</div>
+ <h1>Let life<br> <span>grow green.</span></h1>
+ <p>From a little corner of your home to a garden full of life, find plants and inspiration for your own green space.</p>
+ <p class="hindi">हर घर में हरियाली, हर दिन खुशहाली।</p>
+ <div class="hero-actions"><a href="#plants" class="button primary">Explore plants</a><button class="button outline" data-open-whatsapp>Chat with us</button></div>
+ <div class="hero-note">Flowering plants · Fruit plants · Ornamental plants</div>
+ </div>
+ <div class="hero-visual"><img src="assets/hero.png" alt="Illustrative lush garden nursery filled with tropical foliage and colourful flowering plants" fetchpriority="high"><div class="hero-caption"><span>Nature starts here.</span><small>Illustrative garden image</small></div></div>
+</section>
+<section class="benefits container" aria-label="Ways to explore">
+ <a href="#plants"><span class="feature-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M16 23V9M16 17C6 17 5 7 5 7c8 0 11 4 11 10ZM16 12C16 5 23 3 27 3c0 6-3 9-11 9ZM8 23h16l-2 7H10l-2-7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span><span><strong>Find your plant</strong><small>Explore the catalogue</small></span></a>
+ <a href="#gardens"><span class="feature-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M3 28h26M7 28v-9m0 2-5-5 5-9 5 9-5 5ZM22 28V14m-6 4c-4-6 0-13 6-14 6 1 10 8 6 14H16Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span><span><strong>Design your garden</strong><small>Garden & park enquiries</small></span></a>
+ <a href="#visit"><span class="feature-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M26 13c0 8-10 15-10 15S6 21 6 13a10 10 0 0 1 20 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="13" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg></span><span><strong>Visit in person</strong><small>Find us in Rajhara</small></span></a>
+</section>
+<section id="plants" class="section catalog container">
+ <div class="section-heading"><div><p class="eyebrow">THE PLANT COLLECTION</p><h2>Find your kind of green.</h2></div><p>Explore a few sample varieties for your home and garden. Ask us about current stock and prices.</p></div>
+ <div class="catalog-controls"><div class="filters" role="group" aria-label="Plant categories"><button class="filter active" data-category="All" aria-pressed="true">All plants</button><button class="filter" data-category="Indoor" aria-pressed="false">Indoor</button><button class="filter" data-category="Flowering" aria-pressed="false">Flowering</button><button class="filter" data-category="Fruit" aria-pressed="false">Fruit</button><button class="filter" data-category="Outdoor" aria-pressed="false">Outdoor</button></div><label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Search plants" aria-label="Search plants"></label></div>
+ <div class="product-grid" id="products" aria-live="polite"></div>
+ <p class="catalog-note">Illustrative catalogue · Confirm variety, stock and price with the nursery.</p>
+</section>
+<section id="gardens" class="garden-section">
+ <div class="container garden-grid">
+ <div class="garden-visual"><img src="assets/garden.png" alt="Illustrative lush landscaped garden with colourful plants and a garden pathway" loading="lazy"><span>Garden inspiration</span></div>
+ <div class="garden-copy"><p class="eyebrow">GARDEN & PARK WORK</p><h2>More than plants.<br>A place to bloom.</h2><p>Have a green space in mind? Talk to Green India Nursery about garden and park work, plant selection and creating a space that feels alive.</p><div class="service-list"><span>Home & outdoor gardens</span><span>Park & green spaces</span><span>Plant supply enquiries</span></div><button class="button light" id="garden-enquiry">Discuss your garden</button></div>
+ </div>
+</section>
+<section id="story" class="section container story">
+ <div class="story-images"><img class="owner-main" src="assets/owner-garden.webp" alt="Green India Nursery owner outdoors" loading="lazy"><div class="story-inset"><img src="assets/owner-profile.webp" alt="Green India Nursery owner in a white shirt" loading="lazy"></div><span class="story-label">The face behind the nursery</span></div>
+ <div class="story-copy"><p class="eyebrow">MEET THE OWNER</p><h2>Rooted in a love<br>for plants.</h2><p>Green India Nursery is a local plant nursery in Rajhara. Behind the business is a familiar face sharing the joy of flowers, fruits and greenery through his plant-focused social content.</p><p>Visit the nursery to explore plants in person, discuss what suits your space and ask about garden work.</p><a class="button outline" href="#visit">Come visit us</a></div>
+</section>
+<section id="visit" class="visit section">
+ <div class="container visit-card"><div class="visit-copy"><p class="eyebrow">COME SAY HELLO</p><h2>See the green<br>for yourself.</h2><p>Green India Nursery</p><address>Main Road, Pandawa More,<br>Rajhara</address><a class="phone" href="tel:+919471847753">+91 94718 47753</a><div class="visit-actions"><a class="button primary" href="https://www.google.com/maps/search/?api=1&query=Green+India+Nursery+Pandawa+More+Rajhara" target="_blank" rel="noopener">Get directions</a><button class="button outline" data-open-whatsapp>WhatsApp us</button></div><small>Contact the nursery to confirm opening hours and availability.</small></div><img src="assets/nursery.webp" alt="Actual Green India Nursery entrance and sign at Rajhara" loading="lazy"></div>
+</section>
+</main>
+<footer><div class="container footer-content"><a class="brand footer-brand" href="#top"><span class="logo"><svg viewBox="0 0 48 48" fill="none"><path d="M24 41V19M24 29C8 29 6 14 6 12c13 0 18 7 18 17ZM24 22C24 10 34 6 41 6c0 10-4 16-17 16Z M15 41h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Green India<span class="brand-sub">NURSERY</span></span></a><p>Grow a greener life, one plant at a time.</p><div class="footer-links"><a href="#plants">Plants</a><a href="#gardens">Garden services</a><a href="#visit">Contact</a></div></div><div class="container footer-bottom"><span>© Green India Nursery</span><span>Website demo · Sample catalogue and illustrative images</span></div></footer>
+<button id="floating" data-open-whatsapp aria-label="Chat with the nursery"><svg viewBox="0 0 24 24" fill="none"><path d="M20.5 11.5A8.5 8.5 0 0 1 7.7 19L3 20.5l1.5-4.6A8.5 8.5 0 1 1 20.5 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8c0 4 4 8 8 8l1-2.2-3-1.5-1.2 1.1a8.7 8.7 0 0 1-2.8-2.8L11 9.3 9.5 6.5 8 8Z" fill="currentColor"/></svg><span>Chat with us</span></button>
+<dialog id="dialog"><div id="dialog-body"></div><button class="dialog-close" type="button" aria-label="Close dialog">×</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
